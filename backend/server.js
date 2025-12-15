@@ -22,11 +22,16 @@ connectDB().catch(err => {
 });
 
 app.use(cors({
-   origin: [
+  origin: [
+    'https://tophair.co.nz',           
+    'https://www.tophair.co.nz',       
+    'https://tophair-salon-frontend.vercel.app',  
     /\.vercel\.app$/,
     'http://localhost:3000'
   ],
-  credentials: true
+  credentials: true,
+  methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization']
 }));
 app.use(express.json());
 
