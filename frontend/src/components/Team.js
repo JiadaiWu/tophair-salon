@@ -31,6 +31,14 @@ const Team = () => {
         image: '/images/stylists/Ying.jpg',
         description: t('team.ying.description')
       }
+      ,
+      {
+        id: 'anson',
+        name: t('team.anson.name'),
+        role: t('team.anson.role'),
+        image: '/images/stylists/Anson.jpg',
+        description: t('team.anson.description')
+      }
     ],
     northshore: [
       {
@@ -60,6 +68,13 @@ const Team = () => {
         role: t('team.hyman.role'),
         image: '/images/stylists/Hyman.jpg',
         description: t('team.hyman.description')
+      },
+      {
+        id: 'bin',
+        name: t('team.bin.name'),
+        role: t('team.bin.role'),
+        image: '/images/stylists/Bin.jpg',
+        description: t('team.bin.description')
       }
     ],
     dominion: [
@@ -80,27 +95,21 @@ const Team = () => {
     ],
     city: [
       {
-        id: 'joe',
-        name: t('team.joe.name'),
-        role: t('team.joe.role'),
-        image: '/images/stylists/Joe.jpg',
-        description: t('team.joe.description')
+        id: 'rex',
+        name: t('team.rex.name'),
+        role: t('team.rex.role'),
+        image: '/images/stylists/Rex.jpg',
+        description: t('team.rex.description')
       },
       {
-        id: 'liang',
-        name: t('team.liang.name'),
-        role: t('team.liang.role'),
-        image: '/images/stylists/梁 Liang.jpg',
-        description: t('team.liang.description')
-      },
-      {
-        id: 'gavin',
-        name: t('team.gavin.name'),
-        role: t('team.gavin.role'),
-        image: '/images/stylists/Gavin.jpg',
-        description: t('team.gavin.description')
+        id: 'haichao',
+        name: t('team.haichao.name'),
+        role: t('team.haichao.role'),
+        image: '/images/stylists/Haichao.jpg',
+        description: t('team.haichao.description')
       }
     ]
+    
   };
 
   const stores = [

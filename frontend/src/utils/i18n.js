@@ -206,6 +206,10 @@ const resources = {
       'team.ying.role': 'Color Specialist',
       'team.ying.description': 'Graduated from Auckland Professional Hairdressing Academy, especially skilled in creative matching of trendy hair colors. With unique fashion vision and cutting-edge concepts, combined with exquisite techniques, integrates professional skills into every creation, presenting an exclusive and perfect fashion experience.',
       
+      'team.anson.name': 'Anson',
+      'team.anson.role': 'Technical Director',
+      'team.anson.description': '26 years in the hair industry. Graduated from Vidal Sassoon Academy and studied at Peekaboo Hair Academy in Japan. A well-known technical director in China, specialising in cutting, perming, colouring, bleaching and trendy colours. Looking forward to your visit.',
+
       // North Shore Store
       'team.northshore.title': 'North Shore Store',
       'team.tony.name': 'Tony',
@@ -224,6 +228,10 @@ const resources = {
       'team.hyman.role': 'Styling Expert',
       'team.hyman.description': 'Years of experience with craftsman spirit. Multiple visits to Japan\'s Peek-a-boo Hair Academy for learning. I believe hairstyle and personal style are complementary. With my years of professional skills and communication abilities, I provide the most professional advice based on each customer\'s hair quality, hair volume, head shape and bone structure, and individual differences, to create the perfect hairstyle for you.',
       
+      'team.bin.name': 'Bin',
+      'team.bin.role': 'Technical Director',
+      'team.bin.description': 'With 25 years of experience in the hair industry,I specialise in modern cuts, professional colouring,perms and personalised hair care. Im here to help you look and feel your best.',
+      
       // Dominion Road Store
       'team.dominion.title': 'Dominion Road Store',
       'team.yuan.name': 'Yuan',
@@ -236,18 +244,16 @@ const resources = {
       'team.yu.description': 'I believe hairstyle is not just external decoration, but the best way to show personality and confidence. Therefore, I focus on communication with each customer to understand their preferences and style, in order to provide the most suitable advice and service. Every customer is my important partner. I will help everyone get the best hairstyle experience in a relaxed atmosphere.',
       
       // City Store
-      'team.city.title': 'City Store',
-      'team.joe.name': 'Joe',
-      'team.joe.role': 'Senior Stylist',
-      'team.joe.description': 'Studied and graduated from Fukuoka Belle Epoque Beauty College in Japan and Sevilles The School of Hairdressing. Over 10 years of experience. Humble personality with excellent ability to understand customer needs. Enjoys the pleasure brought by design. Solid professional foundation with strong innovation consciousness. Has high insights into image design and the overall coordination of hairstyle with clothing.',
-      
-      'team.liang.name': 'Liang',
-      'team.liang.role': 'Hair Designer',
-      'team.liang.description': 'A hairdresser who understands you doesn\'t need too much complex communication. Serve public perception, design niche aesthetics. You bring your ideas, I provide my expertise, together creating beauty that belongs exclusively to you!',
-      
-      'team.gavin.name': 'Gavin',
-      'team.gavin.role': 'Master Stylist',
-      'team.gavin.description': 'Entered the industry in 2010. 2011-2014: Joined Beijing Dongtian Styling Sanlitun Store. 2015-2018: Worked at Shenzhen IN STYLE. 2018-2022: Established private high-end hair studio in Shenyang. Advanced training and graduation from Shanghai Sassoon, Shanghai God Hands, UK TONI&GUY, Japan PEEKABOO. Specializes in designing hairstyles based on face shape. There\'s no standard for aesthetics - what I love is high-class.'
+            // City Store
+            'team.city.title': 'City Store',
+
+            'team.rex.name': 'Rex',
+            'team.rex.role': 'Senior Stylist',
+            'team.rex.description': 'Over 10 years of deep experience in the industry, regularly travelling to Shanghai, Japan and Korea for further training. Years of experience with major brand salons, skilled in the full range of cutting, perming, colouring, styling and hair care. Specialises in custom hairstyles based on face shape, hair type and daily habits, never blindly following trends. Strong aesthetic sense and good communication, able to accurately understand customer needs, and keeps learning new styles and colour trends.'
+,
+            'team.haichao.name': 'Haichao',
+            'team.haichao.role': 'Senior Stylist',
+            'team.haichao.description': 'Officially entered the hairdressing industry in 2003, with over 20 years of experience. Previously worked as Technical Director at Armani Salon in Shanghai for two years, where he set up the in-store technical standards, trained stylists, and provided cutting and colour styling for high-end clients. Has studied in South Korea and Japan, absorbing contemporary Korean and Japanese cutting, trendy colour design and textured styling concepts, and blending them with the hair types and aesthetics of local clients. Specialises in personalised hairstyle and colour design, including men\'s cuts, women\'s trims, perms, colouring, highlights and hair extensions, with a strong focus on protecting hair quality.'
     }
   },
   zh: {
@@ -453,6 +459,10 @@ const resources = {
       'team.ying.role': '色彩专家',
       'team.ying.description': '毕业于奥克兰专业美发学院，尤其擅长潮流发色的创意搭配。凭借独到的时尚眼光与前沿理念，结合精湛技艺，将专业技术融入每一次创作，呈现出专属而完美的时尚体验',
       
+      'team.anson.name': 'Anson',
+      'team.anson.role': '技术总监',
+      'team.anson.description': '从业26年，毕业于沙宣美发学院，曾研学于日本peekaboo 美发学院，国内知名技术总监，擅长剪发 烫发 染发 漂发 潮色……期待您的到来……',
+      
       // North Shore Store
       'team.northshore.title': '北岸店',
       'team.tony.name': 'Tony',
@@ -471,6 +481,10 @@ const resources = {
       'team.hyman.role': '造型专家',
       'team.hyman.description': '从业多年，秉乘着匠人精神，曾多次赴日本 peek-a-boo 美发学院学习。我觉得发型与个人风格是互补的，用我多年专业的技术与沟通能，会根据每个客人发质，发量、头型头骨，自身不同给予最专业的建议，做出更符合您完美的发型。',
       
+      'team.bin.name': 'Bin',
+      'team.bin.role': '技术总监',
+      'team.bin.description': '深耕美发行业25年，擅长时尚剪裁、专业染发、烫发以及个性化发质护理。我在这里，帮助你拥有最好的外表和状态。',
+      
       // Dominion Road Store
       'team.dominion.title': 'Dominion rd店',
       'team.yuan.name': '阿远 Yuan',
@@ -483,18 +497,15 @@ const resources = {
       'team.yu.description': '我相信发型不仅仅是一种外在的装饰，更是展现个性和自信的最佳方式。因此，我注重与每位客户的沟通了解他们的喜好和风格，以便能够提供最合适的建议和服务。每位客户都是我的重要合作伙伴，我会让大家在放松的氛围中获得最佳的发型体验。让我为你们的发型带来鲜活的灵感。来我们的沙龙，让我们一起创造属于你们的独特风格!期待与你们的相遇和合作!',
       
       // City Store
+           // City Store
       'team.city.title': 'CITY店',
-      'team.joe.name': 'Joe',
-      'team.joe.role': '高级发型师',
-      'team.joe.description': '曾在日本 福岡 ベルエポック 美容專門学校学习毕业于Sevilles The School Of Hairdressing 从业十余年 为人谦和,对顾客的需求有着很好的理解能力,喜欢设计带来的乐趣专业基础扎实，创新意识强对形象设计以及发型和整体的服装搭配有着很高的见解，喜欢从追求细节上的改变让顾客满意',
-      
-      'team.liang.name': 'Liang 梁',
-      'team.liang.role': '发型设计师',
-      'team.liang.description': '懂你的发型师不需要太多复杂的沟通，服务大众认知，设计小众审美，你带着你的想法，我给予我的专业，共同打造出专属你的美!',
-      
-      'team.gavin.name': 'Gavin',
-      'team.gavin.role': '首席发型师',
-      'team.gavin.description': '2010 年入行，2011-2014年 加入北京东田造型三里屯店，2015-2018年 工作于深圳IN STYLE，2018-2022年在沈阳成立私人高级发型工作室先后进修，毕业于上海沙宣，上海 God hands、英国TONI&GUY 、日本 PEEKABOO，擅长根据脸型设计发型，审美无标准，我爱即高级'
+      'team.rex.name': 'Rex',
+      'team.rex.role': '高级发型师',
+      'team.rex.description': '深耕行业十余年，不定期奔赴（上海-日本-韩国）进修，多年大厂品牌经验，熟练掌握剪发、烫染、造型、发质护理等全套技术。擅长根据顾客脸型、发质、日常习惯定制发型，不盲目跟风款式。审美在线，注重沟通，能准确捕捉顾客需求，日常持续学习新款发型与色彩趋势。'
+       ,
+       'team.haichao.name': '海潮',
+       'team.haichao.role': '高级发型师',
+       'team.haichao.description': '自2003年正式入行美发行业，拥有二十余年美业从业经验。曾任职上海阿玛尼沙龙，担任技术总监，任职两年。期间负责店内技术标准搭建、发型师技术培训，同时承接高端客群剪发、色彩造型服务。先后赴韩国、日本进修学习，吸收日韩当代剪裁、潮色设计与质感造型理念，融合国内客人发质与审美，擅长个性化发型定制、色彩设计｜男士剪发、女士修剪、烫发、染发、挑染、接发等，注重发质保护。'
     }
   }
 };
