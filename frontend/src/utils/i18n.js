@@ -371,7 +371,7 @@ const resources = {
       'footer.address': '<div><strong>City:</strong> 09-3771667<br/>175B Queen Street, Auckland city</div><div><strong>Newmarket:</strong> 09-5290977<br/>38 Remuera Road Newmarket</div><div><strong>Albany:</strong> 09-4481666<br/>Unit 4B 14 Corinthian Drive Albany Auckland</div><div><strong>Balmoral:</strong> 09-6317928<br/>579 Dominion Road, Balmoral</div>',
       'footer.phone': '',
       'footer.email': 'tophair777@gmail.com',
-      'footer.hours': '营业时间',
+      'footer.hours': '所有门店营业时间',
       'footer.hours.detail': '<div><br/>每天营业<br/>上午10:00 - 晚上7:00</div>',
       'footer.hours.sunday': '',
       'footer.contactUs': '联系我们',
