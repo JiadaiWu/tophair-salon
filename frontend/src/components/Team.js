@@ -11,6 +11,13 @@ const Team = () => {
   const stylistsByStore = {
     newmarket: [
       {
+        id: 'anson',
+        name: t('team.anson.name'),
+        role: t('team.anson.role'),
+        image: '/images/stylists/Anson.jpg',
+        description: t('team.anson.description')
+      },
+      {
         id: 'fei',
         name: t('team.fei.name'),
         role: t('team.fei.role'),
@@ -31,16 +38,15 @@ const Team = () => {
         image: '/images/stylists/Ying.jpg',
         description: t('team.ying.description')
       }
-      ,
-      {
-        id: 'anson',
-        name: t('team.anson.name'),
-        role: t('team.anson.role'),
-        image: '/images/stylists/Anson.jpg',
-        description: t('team.anson.description')
-      }
     ],
     northshore: [
+      {
+        id: 'bin',
+        name: t('team.bin.name'),
+        role: t('team.bin.role'),
+        image: '/images/stylists/Bin.jpg',
+        description: t('team.bin.description')
+      },
       {
         id: 'tony',
         name: t('team.tony.name'),
@@ -68,13 +74,6 @@ const Team = () => {
         role: t('team.hyman.role'),
         image: '/images/stylists/Hyman.jpg',
         description: t('team.hyman.description')
-      },
-      {
-        id: 'bin',
-        name: t('team.bin.name'),
-        role: t('team.bin.role'),
-        image: '/images/stylists/Bin.jpg',
-        description: t('team.bin.description')
       }
     ],
     dominion: [

@@ -13,13 +13,12 @@ const Footer = () => {
             <h3>{t('footer.contact')}</h3>
             <div className="footer-address" dangerouslySetInnerHTML={{__html: t('footer.address')}}></div>
           </div>
-          
+
           <div className="footer-section">
             <h3>{t('footer.hours')}</h3>
             <div className="footer-hours" dangerouslySetInnerHTML={{__html: t('footer.hours.detail')}}></div>
-            <div className="footer-hours" dangerouslySetInnerHTML={{__html: t('footer.hours.sunday')}}></div>
           </div>
-          
+
           <div className="footer-section">
             <h3>{t('footer.contactUs')}</h3>
             <div className="footer-social">
@@ -29,7 +28,7 @@ const Footer = () => {
             </div>
           </div>
         </div>
-        
+
         <div className="footer-bottom">
           <p className="footer-copyright">{t('footer.copyright')}</p>
         </div>
@@ -39,5 +38,3 @@ const Footer = () => {
 };
 
 export default Footer;
-
-
